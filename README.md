@@ -1,5 +1,7 @@
 # CosturIA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25538081.svg)](https://doi.org/10.5281/zenodo.25538081)
+
 Una prenda recorre ocho estaciones, del figurín al reparto, con Python real en el navegador. Aplicación web de un solo fichero para **Automatización y Robotización de la Producción** (8529), Grado en Gestión, Tecnología y Moda, Universidad Miguel Hernández de Elche.
 
 **Usar la app:** https://fborrasumh.github.io/costuria/
@@ -68,7 +70,7 @@ ORCID: Rafael Puerto Manchón [0000-0003-2326-2743](https://orcid.org/0000-0003-
 
 ## Cómo citar
 
-Puerto Manchón, R., Soler Mora, F. J. y Borrás Rocher, F. (2026). *CosturIA* (v1.0.0) [Software]. (DOI en trámite)
+Puerto Manchón, R., Soler Mora, F. J. y Borrás Rocher, F. (2026). *CosturIA* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25538081
 
 ## Licencia
 
