@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0F2237">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net/pyodide/; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data: blob:; media-src blob: data:; connect-src https://cdn.jsdelivr.net/pyodide/; worker-src blob:; base-uri 'none'; form-action 'none'">
-<meta name="author" content="Rafael Puerto Manchón; Francisco José Soler Mora; Fernando Borrás Rocher">
+<meta name="author" content="Rafael Puerto Manchón; Fernando Borrás Rocher">
 <meta name="description" content="Aprende Automatización y Robotización de la Producción siguiendo una prenda por ocho estaciones: diseño, conjunto, patrón, marcada, línea, Grafcet, robot y logística. Python real en el navegador, sin IA generativa.">
 <title>CosturIA · Una prenda, del figurín al reparto, con Python en el navegador</title><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -510,7 +510,6 @@ input[type=range]{width:100%;accent-color:#C2410C;height:24px;margin:0}input[typ
     <div class="actions"><button class="btn btn-primary btn-big" id="btnStart" type="button"><svg class="i"><use href="#i-play"/></svg><span data-i18n="s.empezar">Empezar</span></button><button class="btn btn-ghost btn-big" id="btnEjemplo" type="button"><svg class="i"><use href="#i-eye"/></svg><span data-i18n="s.ejemplo">Ver el ejemplo resuelto</span></button></div>
     <div class="fa-autores"><span class="fa-autores-cap" data-i18n="Realizada entre">Realizada entre</span>
       <div class="fa-autor"><span class="fa-av" style="--c:#E4572E">RP</span><div><b>Rafael Puerto Manchón</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0003-2326-2743" target="_blank" rel="noopener">ORCID 0000-0003-2326-2743</a></div></div><span class="fa-x">×</span>
-      <div class="fa-autor"><span class="fa-av" style="--c:#0E8C7A">FJ</span><div><b>Francisco José Soler Mora</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0009-0006-7396-6596" target="_blank" rel="noopener">ORCID 0009-0006-7396-6596</a></div></div><span class="fa-x">×</span>
       <div class="fa-autor"><span class="fa-av" style="--c:#1F6FB2">FB</span><div><b>Fernando Borrás Rocher</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-5519-4573" target="_blank" rel="noopener">ORCID 0000-0002-5519-4573</a></div></div>
       <p class="fa-idea" data-i18n="idea">A partir de GenImOda, GenOutFitS y GenPatModa, las apps de moda de Rafael Puerto para esta asignatura.</p></div>
   </div>
@@ -530,7 +529,7 @@ input[type=range]{width:100%;accent-color:#C2410C;height:24px;margin:0}input[typ
 <section class="screen" data-step="12" id="profesorado"></section>
 </main>
 
-<footer class="fa-foot"><hr><p><b>CosturIA</b> · Rafael Puerto Manchón · Francisco José Soler Mora · Fernando Borrás Rocher · Universidad Miguel Hernández de Elche. <span data-i18n="f.pie">Herramienta docente sin IA generativa. Los tiempos, precios y robots son valores didácticos. Tus datos se guardan solo en este navegador.</span></p></footer>
+<footer class="fa-foot"><hr><p><b>CosturIA</b> · Rafael Puerto Manchón · Fernando Borrás Rocher · Universidad Miguel Hernández de Elche. <span data-i18n="f.pie">Herramienta docente sin IA generativa. Los tiempos, precios y robots son valores didácticos. Tus datos se guardan solo en este navegador.</span></p></footer>
 <div class="bottomnav"><div class="bn-in"><button class="btn btn-ghost" id="navBack" type="button"><svg class="i"><use href="#i-left"/></svg><span data-i18n="Atrás">Atrás</span></button><div class="bn-hint" id="navHint"></div><button class="btn btn-primary" id="navNext" type="button"><span id="navNextTxt">Siguiente</span><svg class="i"><use href="#i-right"/></svg></button></div></div>
 
 
@@ -2534,7 +2533,7 @@ const I18N = {
 /* ══ datos.js — la asignatura como datos: guía docente, empresas por semilla, mandos y teoría de cada estación.
    Para adaptar la app a otra universidad se cambia este fichero, no el código. _('…') solo marca los textos que hay que traducir. ══ */
 const _ = s => s;
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const GUIA = {codigo: '8529', objetivos: [   // texto literal de la guía docente 2026-2027, abreviado al núcleo
   ['O1', 'U2', _('Fundamentos del proceso productivo en la moda')], ['O2', 'U1', _('Impacto de la IA en diseño, fabricación y distribución')],
   ['O3', 'U2', _('Tecnologías de fabricación y niveles de automatización')], ['O4', 'U3', _('Sistemas robotizados en producción y distribución')],

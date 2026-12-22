@@ -1,7 +1,7 @@
 /* ══ datos.js — la asignatura como datos: guía docente, empresas por semilla, mandos y teoría de cada estación.
    Para adaptar la app a otra universidad se cambia este fichero, no el código. _('…') solo marca los textos que hay que traducir. ══ */
 const _ = s => s;
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const GUIA = {codigo: '8529', objetivos: [   // texto literal de la guía docente 2026-2027, abreviado al núcleo
   ['O1', 'U2', _('Fundamentos del proceso productivo en la moda')], ['O2', 'U1', _('Impacto de la IA en diseño, fabricación y distribución')],
   ['O3', 'U2', _('Tecnologías de fabricación y niveles de automatización')], ['O4', 'U3', _('Sistemas robotizados en producción y distribución')],

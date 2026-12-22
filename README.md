@@ -62,15 +62,15 @@ PYODIDE_DIR=/ruta/pyodide python3 tests/navegador_test.py   # navegador con Pyod
 
 ## Autoría
 
-Rafael Puerto Manchón, Francisco José Soler Mora y Fernando Borrás Rocher (Universidad Miguel Hernández de Elche).
+Rafael Puerto Manchón y Fernando Borrás Rocher (Universidad Miguel Hernández de Elche).
 
 A partir de GenImOda, GenOutFitS y GenPatModa, las apps de moda de Rafael Puerto para esta asignatura.
 
-ORCID: Rafael Puerto Manchón [0000-0003-2326-2743](https://orcid.org/0000-0003-2326-2743) · Francisco José Soler Mora [0009-0006-7396-6596](https://orcid.org/0009-0006-7396-6596) · Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573)
+ORCID: Rafael Puerto Manchón [0000-0003-2326-2743](https://orcid.org/0000-0003-2326-2743) · Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573)
 
 ## Cómo citar
 
-Puerto Manchón, R., Soler Mora, F. J. y Borrás Rocher, F. (2026). *CosturIA* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25538081
+Puerto Manchón, R. y Borrás Rocher, F. (2026). *CosturIA* (v1.0.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25538081
 
 ## Licencia
 

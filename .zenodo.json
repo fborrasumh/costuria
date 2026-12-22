@@ -1,7 +1,7 @@
 {
  "title": "CosturIA: una prenda, del figurín al reparto, con Python en el navegador",
  "upload_type": "software",
- "version": "1.0.0",
+ "version": "1.0.1",
  "license": "MIT",
  "access_right": "open",
  "language": "spa",
@@ -11,11 +11,6 @@
    "name": "Puerto Manchón, Rafael",
    "affiliation": "Universidad Miguel Hernández de Elche",
    "orcid": "0000-0003-2326-2743"
-  },
-  {
-   "name": "Soler Mora, Francisco José",
-   "affiliation": "Universidad Miguel Hernández de Elche",
-   "orcid": "0009-0006-7396-6596"
   },
   {
    "name": "Borrás Rocher, Fernando",
