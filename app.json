@@ -1,0 +1,76 @@
+{
+ "slug": "costuria",
+ "name": "CosturIA",
+ "tagline": "Una prenda, del figurín al reparto, con Python en el navegador",
+ "description": "Aprende Automatización y Robotización de la Producción siguiendo una prenda por ocho estaciones: diseño, conjunto, patrón, marcada, línea, Grafcet, robot y logística. Python real en el navegador, sin IA generativa.",
+ "eyebrow": "Automatización y Robotización de la Producción · 8529 · Universidad Miguel Hernández de Elche",
+ "h1": "Una prenda recorre *toda la fábrica*",
+ "lede": "Recibes una microempresa de moda y llevas su prenda del figurín al reparto por ocho estaciones. Lo que decides en una cambia las siguientes, y cada cálculo es Python que puedes leer y modificar.",
+ "logo_icon": "tijeras",
+ "ia": false,
+ "lang": "es",
+ "langs": [
+  "es",
+  "en",
+  "pt"
+ ],
+ "i18n": {
+  "en": {
+   "title": "CosturIA · One garment, from sketch to delivery, with Python in the browser",
+   "eyebrow": "Automation and Robotisation of Production · 8529 · Miguel Hernández University of Elche",
+   "h1": "One garment travels through *the whole factory*",
+   "lede": "You are given a fashion micro-company and take its garment from sketch to delivery through eight stations. What you decide in one changes the next, and every calculation is Python you can read and modify."
+  },
+  "pt": {
+   "title": "CosturIA · Uma peça, do croqui à entrega, com Python no navegador",
+   "eyebrow": "Automatização e Robotização da Produção · 8529 · Universidade Miguel Hernández de Elche",
+   "h1": "Uma peça percorre *toda a fábrica*",
+   "lede": "Recebe uma microempresa de moda e leva a sua peça do croqui à entrega por oito estações. O que decide numa altera as seguintes, e cada cálculo é Python que pode ler e modificar."
+  }
+ },
+ "authors": [
+  {
+   "name": "Rafael Puerto Manchón",
+   "orcid": "0000-0003-2326-2743",
+   "affiliation": "Universidad Miguel Hernández de Elche"
+  },
+  {
+   "name": "Francisco José Soler Mora",
+   "orcid": "0009-0006-7396-6596",
+   "affiliation": "Universidad Miguel Hernández de Elche"
+  },
+  {
+   "name": "Fernando Borrás Rocher",
+   "orcid": "0000-0002-5519-4573",
+   "affiliation": "Universidad Miguel Hernández de Elche"
+  }
+ ],
+ "idea_credit": "A partir de GenImOda, GenOutFitS y GenPatModa, las apps de moda de Rafael Puerto para esta asignatura.",
+ "modules": [
+  "00-utils",
+  "10-persist",
+  "60-nav",
+  "65-i18n",
+  "70-report"
+ ],
+ "app_js": [
+  "i18n.js",
+  "datos.js",
+  "banco.js",
+  "generado.js",
+  "motor.js",
+  "ui.js"
+ ],
+ "catalog": {
+  "cat": "doc",
+  "icon": "ti-needle-thread",
+  "sub_es": "Automatización y robotización en la moda",
+  "desc_es": "Una prenda recorre ocho estaciones (diseño, conjunto, patrón, marcada, línea, Grafcet, robot y logística) con Python real en el navegador y sin IA generativa.",
+  "sub_en": "Automation and robotics in fashion",
+  "desc_en": "One garment goes through eight stations (design, outfit, pattern, marker, line, Grafcet, robot and logistics) with real Python in the browser and no generative AI.",
+  "tit_es": "Grado en Gestión, Tecnología y Moda",
+  "comp_es": "Automatización y Robotización de la Producción (8529)",
+  "tit_en": "Bachelor in Fashion Management and Technology",
+  "comp_en": "Automation and Robotisation of Production (8529)"
+ }
+}

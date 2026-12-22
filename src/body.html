@@ -1,0 +1,45 @@
+<div class="topbar">
+  <div class="tb-in">
+    <button class="logo" id="goHome" type="button" aria-label="Inicio" data-i18n-attr="aria-label:Inicio"><span class="anv"><svg class="i"><use href="#i-tijeras"/></svg></span><span>Costur<em>IA</em></span></button>
+    <nav class="stepper" id="stepper" aria-label="Pasos" data-i18n-attr="aria-label:Pasos"></nav>
+    <div class="tb-tools"><div class="tb-lang" id="langBox"><select id="selLang" class="tb-sel" aria-label="Idioma" data-i18n-attr="aria-label:Idioma"></select></div><button class="tb-btn" id="btnHelp" type="button"><svg class="i"><use href="#i-help"/></svg><span class="lbl" data-i18n="Ayuda">Ayuda</span></button></div>
+  </div>
+  <div class="progress"><span id="progBar"></span></div>
+</div>
+
+<main id="app">
+<!-- 0 · INICIO: portada con el qué, el para quién y los autores -->
+<section class="screen" data-step="0">
+  <div class="hero">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Automatización y Robotización de la Producción · 8529 · Universidad Miguel Hernández de Elche</p>
+    <h1 data-i18n="hero.h1">Una prenda recorre <em>toda la fábrica</em></h1>
+    <p class="lede" data-i18n="hero.lede">Recibes una microempresa de moda y llevas su prenda del figurín al reparto por ocho estaciones. Lo que decides en una cambia las siguientes, y cada cálculo es Python que puedes leer y modificar.</p>
+    <div class="actions"><button class="btn btn-primary btn-big" id="btnStart" type="button"><svg class="i"><use href="#i-play"/></svg><span data-i18n="s.empezar">Empezar</span></button><button class="btn btn-ghost btn-big" id="btnEjemplo" type="button"><svg class="i"><use href="#i-eye"/></svg><span data-i18n="s.ejemplo">Ver el ejemplo resuelto</span></button></div>
+    <div class="fa-autores"><span class="fa-autores-cap" data-i18n="Realizada entre">Realizada entre</span>
+      <div class="fa-autor"><span class="fa-av" style="--c:#E4572E">RP</span><div><b>Rafael Puerto Manchón</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0003-2326-2743" target="_blank" rel="noopener">ORCID 0000-0003-2326-2743</a></div></div><span class="fa-x">×</span>
+      <div class="fa-autor"><span class="fa-av" style="--c:#0E8C7A">FJ</span><div><b>Francisco José Soler Mora</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0009-0006-7396-6596" target="_blank" rel="noopener">ORCID 0009-0006-7396-6596</a></div></div><span class="fa-x">×</span>
+      <div class="fa-autor"><span class="fa-av" style="--c:#1F6FB2">FB</span><div><b>Fernando Borrás Rocher</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-5519-4573" target="_blank" rel="noopener">ORCID 0000-0002-5519-4573</a></div></div>
+      <p class="fa-idea" data-i18n="idea">A partir de GenImOda, GenOutFitS y GenPatModa, las apps de moda de Rafael Puerto para esta asignatura.</p></div>
+  </div>
+  <div id="inicio"></div>
+</section>
+<section class="screen" data-step="1" id="s1"></section>
+<section class="screen" data-step="2" id="s2"></section>
+<section class="screen" data-step="3" id="s3"></section>
+<section class="screen" data-step="4" id="s4"></section>
+<section class="screen" data-step="5" id="s5"></section>
+<section class="screen" data-step="6" id="s6"></section>
+<section class="screen" data-step="7" id="s7"></section>
+<section class="screen" data-step="8" id="s8"></section>
+<section class="screen" data-step="9" id="hilo"></section>
+<section class="screen" data-step="10" id="practica"></section>
+<section class="screen" data-step="11" id="progreso"></section>
+<section class="screen" data-step="12" id="profesorado"></section>
+</main>
+
+<footer class="fa-foot"><hr><p><b>CosturIA</b> · Rafael Puerto Manchón · Francisco José Soler Mora · Fernando Borrás Rocher · Universidad Miguel Hernández de Elche. <span data-i18n="f.pie">Herramienta docente sin IA generativa. Los tiempos, precios y robots son valores didácticos. Tus datos se guardan solo en este navegador.</span></p></footer>
+<div class="bottomnav"><div class="bn-in"><button class="btn btn-ghost" id="navBack" type="button"><svg class="i"><use href="#i-left"/></svg><span data-i18n="Atrás">Atrás</span></button><div class="bn-hint" id="navHint"></div><button class="btn btn-primary" id="navNext" type="button"><span id="navNextTxt">Siguiente</span><svg class="i"><use href="#i-right"/></svg></button></div></div>
+
+
+<div class="modal" id="mHelp" role="dialog" aria-modal="true" aria-labelledby="mHelpT"><div class="modal-box"><div class="modal-head"><h2 id="mHelpT" data-i18n="Ayuda">Ayuda</h2><button type="button" data-close data-i18n="Cerrar">Cerrar</button></div><div class="modal-body"><div class="glos" id="glos"></div></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>

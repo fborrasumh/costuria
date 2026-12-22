@@ -1,0 +1,43 @@
+{
+ "title": "CosturIA: una prenda, del figurín al reparto, con Python en el navegador",
+ "upload_type": "software",
+ "version": "1.0.0",
+ "license": "MIT",
+ "access_right": "open",
+ "language": "spa",
+ "description": "<p>Aplicación web de un solo fichero para la asignatura Automatización y Robotización de la Producción (8529), Grado en Gestión, Tecnología y Moda, Universidad Miguel Hernández de Elche. Una prenda recorre ocho estaciones (diseño, conjunto, patrón, marcada, línea de confección, Grafcet, robot y logística) y la salida de cada una alimenta la siguiente. Los cálculos los hace Python en el navegador (Pyodide, NumPy, Shapely y scikit-learn), con el código visible y editable y sin IA generativa. En español, inglés y portugués.</p><p>A partir de GenImOda, GenOutFitS y GenPatModa, las apps de moda de Rafael Puerto para esta asignatura. Los tiempos, precios, tallas y robots son valores didácticos.</p>",
+ "creators": [
+  {
+   "name": "Puerto Manchón, Rafael",
+   "affiliation": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0003-2326-2743"
+  },
+  {
+   "name": "Soler Mora, Francisco José",
+   "affiliation": "Universidad Miguel Hernández de Elche",
+   "orcid": "0009-0006-7396-6596"
+  },
+  {
+   "name": "Borrás Rocher, Fernando",
+   "affiliation": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5519-4573"
+  }
+ ],
+ "keywords": [
+  "moda",
+  "automatización",
+  "robótica",
+  "Grafcet",
+  "logística",
+  "Python",
+  "Pyodide",
+  "docencia universitaria"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/fborrasumh/costuria",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  }
+ ]
+}
